@@ -1,0 +1,25 @@
+# Core Data Processing
+pandas>=2.2.0
+numpy>=2.0.0
+
+# Data Visualization
+matplotlib>=3.11.1
+seaborn>=0.13.2
+
+# Machine Learning
+scikit-learn>=1.6.0
+scipy>=1.15.0
+
+# Jupyter Notebook
+jupyter>=1.1.1
+ipykernel>=6.29.5
+
+# Progress Bars (Optional)
+tqdm>=4.67.0
+
+# Interactive Visualizations (Optional)
+plotly>=6.0.0
+
+# Word Cloud Visualization (Optional)
+wordcloud>=1.9.4
+
